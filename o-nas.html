@@ -257,11 +257,14 @@
     .book-icon { width: 28px; height: 28px; color: var(--gold-primary); margin-top: 15px; opacity: 0.9; stroke-width: 1.5; }
 
     /* OŚ CZASU */
+    .timeline-intro-note { font-size: 15.5px; line-height: 1.7; color: var(--text-muted); max-width: 650px; margin: 12px auto 0; }
+    .timeline-intro-note a { color: var(--gold-primary); font-weight: 600; text-decoration: none; border-bottom: 1.5px solid rgba(158, 132, 70, 0.35); padding-bottom: 1px; transition: color 0.2s ease, border-color 0.2s ease; }
+    .timeline-intro-note a:hover { color: var(--text-dark); border-bottom-color: var(--text-dark); }
     .timeline { position: relative; margin-top: 60px; padding-left: 60px; }
-    .timeline::before { content: ''; position: absolute; left: 19px; top: 0; bottom: 0; width: 2px; background: var(--border-light); }
+    .timeline::before { content: ''; position: absolute; left: 19px; top: 20px; bottom: 0; width: 2px; background: var(--border-light); }
     .timeline-item { position: relative; margin-bottom: 50px; }
     .timeline-item:last-child { margin-bottom: 0; }
-    .timeline-year { position: absolute; left: -80px; top: 0; width: 40px; height: 40px; background: var(--gold-primary); color: #ffffff; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-family: 'JetBrains Mono', monospace; font-size: 14px; font-weight: 600; z-index: 2; }
+    .timeline-year { position: absolute; left: -60px; top: 0; width: 40px; height: 40px; background: var(--gold-primary); color: #ffffff; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-family: 'JetBrains Mono', monospace; font-size: 14px; font-weight: 600; z-index: 2; }
     
     .timeline-content { background: #ffffff; border: 1px solid var(--border-light); border-radius: 12px; padding: 35px; }
     .tl-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 20px; }
@@ -578,12 +581,18 @@
       .acronym-item.central .acronym-letter {
         font-size: 42px;
       }
+      .timeline-intro-note {
+        font-size: 14px;
+        line-height: 1.6;
+        margin-top: 10px;
+      }
       .timeline {
         padding-left: 36px;
         margin-top: 25px;
       }
       .timeline::before {
-        left: 11px;
+        left: 12px;
+        top: 13px;
       }
       .timeline-year {
         left: -36px;
@@ -900,48 +909,14 @@
     <!-- OŚ CZASU -->
     <div class="section-header" style="margin-top: 100px;">
       <h2 class="section-title">Ścieżka Rozwoju</h2>
-      <div class="section-subtitle">Od najnowszych inicjatyw do naszych początków</div>
+      <div class="section-subtitle">Działalność klubu MKRSI przed powołaniem Fundacji</div>
+      <p class="timeline-intro-note">
+        Poniższa oś czasu dokumentuje inicjatywy zrealizowane przez nas w ramach działalności klubu MKRSI, zanim powołaliśmy Fundację BONSA. Bieżące projekty i wydarzenia Fundacji znajdziesz w zakładce <a href="aktualnosci.html">Aktualności</a>.
+      </p>
     </div>
 
     <div class="timeline">
       
-      <!-- Listopad 2026 - Nowe wydarzenie -->
-      <div class="timeline-item">
-        <div class="timeline-year">'26</div>
-        <div class="timeline-content">
-          <div class="tl-header">
-            <h3 class="tl-title">16 Listopada 2026 - Architektura przekonań. Dlaczego ludzki mózg wybiera iluzję w obliczu faktów?</h3>
-            <span class="tl-badge">Warsztaty</span>
-          </div>
-          <p class="tl-text">
-            W warsztatach wzięli udział przedstawiciele Młodzieżowej Rady Miasta Tychy. Głównym tematem spotkania była teoria „System 1 i System 2” – psychologiczna koncepcja spopularyzowana przez laureata Nagrody Nobla, Daniela Kahnemana. Omówiliśmy, dlaczego odruchowo podejmujemy niektóre decyzje, z jakiego powodu ludzki mózg często wybiera prostotę zamiast prawdy i jak przekłada się to na nasze codzienne wybory. Poruszyliśmy również koncepcję HALT w kontekście podejmowania ważnych decyzji. Na zakończenie, uczestnicy mieli okazję wziąć udział w autorskiej grze symulacyjnej, bezpośrednio związanej z tematyką spotkania.
-          </p>
-          <div class="tl-tags">
-            <div class="tl-tag">🧠 Daniel Kahneman: System 1 i 2</div>
-            <div class="tl-tag">🤝 Młodzieżowa Rada Miasta Tychy</div>
-            <div class="tl-tag">🎯 Koncepcja HALT &amp; Symulacja</div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Wrzesień 2026 -->
-      <div class="timeline-item">
-        <div class="timeline-year">'26</div>
-        <div class="timeline-content">
-          <div class="tl-header">
-            <h3 class="tl-title">16 Września 2026 - Warsztaty „Szacunek między słowami”</h3>
-            <span class="tl-badge">Edukacja</span>
-          </div>
-          <p class="tl-text">
-            W CEZ Centrum Edukacji Zawodowej w Tychach, Zosia Zdziebko i Bartek Mamok, poprowadzili samodzielne warsztaty. Spotkanie upłynęło pod znakiem dobrej energii, otwartości oraz nauki uważnego słuchania i rozmowy o sile wzajemnego szacunku.
-          </p>
-          <div class="tl-tags">
-            <div class="tl-tag">🎓 CEZ Centrum Edukacji Zawodowej</div>
-            <div class="tl-tag">🗣️ Rozmowy o wzajemnym szacunku</div>
-          </div>
-        </div>
-      </div>
-
       <!-- Początek 2026 -->
       <div class="timeline-item">
         <div class="timeline-year">'26</div>
